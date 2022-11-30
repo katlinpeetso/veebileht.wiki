@@ -3,4 +3,4 @@ Tiimiliikmed on Johanna Kaare, Kätlin Peetso ja Rasmus Made.
 Tiimisisene tööjaotus:
 Johanna - iseloomustuse vaheleht, kujunduse css, javascriptiga otsingukast; 
 Kätlin - avaleht, avalehe css, toitumise vaheleht; 
-Rasmus - leviku ja vaata ka vaheleht, projekti kodukausta üles laadimine
+Rasmus - leviku ja vaata ka vaheleht, projekti kodukausta üles laadimine.
